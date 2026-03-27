@@ -1,0 +1,338 @@
+{
+  "tomato": {
+    "type": "vegetable",
+    "dur": [
+      4,
+      7
+    ],
+    "yield_range": [
+      60,
+      180
+    ],
+    "price_range": [
+      600,
+      2800
+    ],
+    "seed_unit_cost": 120
+  },
+  "capsicum": {
+    "type": "vegetable",
+    "dur": [
+      4,
+      7
+    ],
+    "yield_range": [
+      50,
+      140
+    ],
+    "price_range": [
+      800,
+      3500
+    ],
+    "seed_unit_cost": 150
+  },
+  "potato": {
+    "type": "vegetable",
+    "dur": [
+      3,
+      5
+    ],
+    "yield_range": [
+      80,
+      200
+    ],
+    "price_range": [
+      500,
+      1800
+    ],
+    "seed_unit_cost": 800
+  },
+  "pea": {
+    "type": "vegetable",
+    "dur": [
+      3,
+      5
+    ],
+    "yield_range": [
+      30,
+      80
+    ],
+    "price_range": [
+      1000,
+      4000
+    ],
+    "seed_unit_cost": 90
+  },
+  "maize": {
+    "type": "field",
+    "dur": [
+      3,
+      5
+    ],
+    "yield_range": [
+      20,
+      55
+    ],
+    "price_range": [
+      1400,
+      2200
+    ],
+    "seed_unit_cost": 180
+  },
+  "wheat": {
+    "type": "field",
+    "dur": [
+      4,
+      6
+    ],
+    "yield_range": [
+      15,
+      35
+    ],
+    "price_range": [
+      2015,
+      2300
+    ],
+    "seed_unit_cost": 25
+  },
+  "ginger": {
+    "type": "vegetable",
+    "dur": [
+      7,
+      10
+    ],
+    "yield_range": [
+      60,
+      130
+    ],
+    "price_range": [
+      1500,
+      4500
+    ],
+    "seed_unit_cost": 60
+  },
+  "garlic": {
+    "type": "vegetable",
+    "dur": [
+      5,
+      8
+    ],
+    "yield_range": [
+      40,
+      100
+    ],
+    "price_range": [
+      1200,
+      4000
+    ],
+    "seed_unit_cost": 70
+  },
+  "onion": {
+    "type": "vegetable",
+    "dur": [
+      4,
+      6
+    ],
+    "yield_range": [
+      50,
+      120
+    ],
+    "price_range": [
+      800,
+      3500
+    ],
+    "seed_unit_cost": 100
+  },
+  "cabbage": {
+    "type": "vegetable",
+    "dur": [
+      3,
+      5
+    ],
+    "yield_range": [
+      60,
+      150
+    ],
+    "price_range": [
+      600,
+      2500
+    ],
+    "seed_unit_cost": 80
+  },
+  "cauliflower": {
+    "type": "vegetable",
+    "dur": [
+      3,
+      5
+    ],
+    "yield_range": [
+      50,
+      130
+    ],
+    "price_range": [
+      700,
+      3000
+    ],
+    "seed_unit_cost": 90
+  },
+  "apple": {
+    "type": "fruit",
+    "dur": [
+      6,
+      9
+    ],
+    "yield_range": [
+      40,
+      160
+    ],
+    "price_range": [
+      2500,
+      7000
+    ],
+    "seed_unit_cost": 150
+  },
+  "mango": {
+    "type": "fruit",
+    "dur": [
+      5,
+      7
+    ],
+    "yield_range": [
+      50,
+      180
+    ],
+    "price_range": [
+      1500,
+      5000
+    ],
+    "seed_unit_cost": 200
+  },
+  "litchi": {
+    "type": "fruit",
+    "dur": [
+      4,
+      6
+    ],
+    "yield_range": [
+      30,
+      100
+    ],
+    "price_range": [
+      2000,
+      6000
+    ],
+    "seed_unit_cost": 180
+  },
+  "plum": {
+    "type": "fruit",
+    "dur": [
+      5,
+      7
+    ],
+    "yield_range": [
+      35,
+      100
+    ],
+    "price_range": [
+      1800,
+      5500
+    ],
+    "seed_unit_cost": 160
+  },
+  "peach": {
+    "type": "fruit",
+    "dur": [
+      4,
+      6
+    ],
+    "yield_range": [
+      40,
+      120
+    ],
+    "price_range": [
+      1500,
+      5000
+    ],
+    "seed_unit_cost": 150
+  },
+  "pear": {
+    "type": "fruit",
+    "dur": [
+      5,
+      7
+    ],
+    "yield_range": [
+      35,
+      110
+    ],
+    "price_range": [
+      1800,
+      6000
+    ],
+    "seed_unit_cost": 160
+  },
+  "strawberry": {
+    "type": "fruit",
+    "dur": [
+      4,
+      6
+    ],
+    "yield_range": [
+      30,
+      100
+    ],
+    "price_range": [
+      3000,
+      9000
+    ],
+    "seed_unit_cost": 12
+  },
+  "walnut": {
+    "type": "fruit",
+    "dur": [
+      6,
+      9
+    ],
+    "yield_range": [
+      20,
+      60
+    ],
+    "price_range": [
+      4000,
+      12000
+    ],
+    "seed_unit_cost": 200
+  },
+  "kiwi": {
+    "type": "fruit",
+    "dur": [
+      6,
+      9
+    ],
+    "yield_range": [
+      30,
+      90
+    ],
+    "price_range": [
+      3500,
+      10000
+    ],
+    "seed_unit_cost": 250
+  },
+  "cherry": {
+    "type": "fruit",
+    "dur": [
+      4,
+      6
+    ],
+    "yield_range": [
+      20,
+      70
+    ],
+    "price_range": [
+      5000,
+      15000
+    ],
+    "seed_unit_cost": 180
+  }
+}

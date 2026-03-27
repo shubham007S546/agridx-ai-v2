@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment ❌ IMPORTANT
+agridx_env/
+myenv/
+venv/
+env/
+
+# Dataset ❌ VERY IMPORTANT
+ml/data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
